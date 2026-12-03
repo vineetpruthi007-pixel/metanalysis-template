@@ -1,0 +1,22 @@
+# Full-text articles (copyrighted — keep local only)
+fulltexts/
+*.pdf
+!manuscript/**/*.pdf
+
+# Generated analysis output (regenerate with analysis/meta_analysis.R)
+analysis/output/*
+!analysis/output/.gitkeep
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+*.Rproj
+
+# Office temp files
+~$*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini

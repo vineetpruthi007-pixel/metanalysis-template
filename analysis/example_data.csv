@@ -1,0 +1,9 @@
+study_id,first_author,year,outcome,outcome_type,timepoint,events_int,n_int,events_ctrl,n_ctrl,mean_int,sd_int,mean_ctrl,sd_ctrl,subgroup,rob_overall,source_location,extractor,notes
+DemoA2015,DemoA,2015,mortality_30d,binary,30 days,12,110,18,108,,,,,RCT,low,Table 2,XX,FICTITIOUS DEMO DATA
+DemoB2016,DemoB,2016,mortality_30d,binary,30 days,8,95,15,97,,,,,RCT,some concerns,Table 3,XX,FICTITIOUS DEMO DATA
+DemoC2018,DemoC,2018,mortality_30d,binary,30 days,20,240,29,236,,,,,cohort,high,Table 2,XX,FICTITIOUS DEMO DATA
+DemoD2019,DemoD,2019,mortality_30d,binary,30 days,5,60,9,62,,,,,RCT,low,Results text,XX,FICTITIOUS DEMO DATA
+DemoE2021,DemoE,2021,mortality_30d,binary,30 days,31,400,38,395,,,,,cohort,some concerns,Table 4,XX,FICTITIOUS DEMO DATA
+DemoA2015,DemoA,2015,length_of_stay,continuous,discharge,,110,,108,8.2,3.1,9.4,3.6,RCT,low,Table 2,XX,FICTITIOUS DEMO DATA
+DemoB2016,DemoB,2016,length_of_stay,continuous,discharge,,95,,97,7.9,2.8,8.8,3.0,RCT,some concerns,Table 3,XX,FICTITIOUS DEMO DATA
+DemoD2019,DemoD,2019,length_of_stay,continuous,discharge,,60,,62,10.1,4.2,10.6,4.4,RCT,low,Table 2,XX,FICTITIOUS DEMO DATA
